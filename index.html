@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<!--
+  AKASH PORTFOLIO — index.html
+  Save at: portfolio/index.html
+-->
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Akash — B.Tech IT Student, Aspiring Software Developer & UI/UX Designer from Tamil Nadu, India." />
+  <title>Akash — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧑‍💻</text></svg>" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     CUSTOM CURSOR
+══════════════════════════════════════════ -->
+<div class="cursor"     id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ══════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════ -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">Tech</a>
+
+    <ul class="nav-menu">
+      <li><a href="#hero"           class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn-theme" id="themeToggle" title="Toggle theme">☀️</button>
+      <a href="assets/resume.pdf" class="btn btn-primary btn-sm" download>Resume ↓</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#hero">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ══════════════════════════════════════════
+     HERO SECTION
+══════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero-inner">
+
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to Internships &amp; Fresher Roles · Tamil Nadu, India
+      </div>
+
+      <h1 class="hero-name">Akash</h1>
+
+      <p class="hero-title">
+        <strong><span id="typedText" class="hero-typed"></span><span class="typed-cursor">|</span></strong>
+      </p>
+
+      <p class="hero-desc">
+        A B.Tech IT student building digital products at the intersection of clean code
+        and thoughtful design. I craft experiences that are fast, beautiful, and human.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work →</a>
+        <a href="#contact"  class="btn btn-ghost">Let's Connect</a>
+        <a href="assets/resume.pdf" class="btn btn-ghost" download>Download CV ↓</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="3" data-suffix="+">0+</div>
+          <div class="hero-stat-label">Projects Built</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="5" data-suffix="+">0+</div>
+          <div class="hero-stat-label">Technologies</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">∞</div>
+          <div class="hero-stat-label">Ideas & Drive</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-bar"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ABOUT SECTION
+══════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Visual -->
+      <div class="about-visual reveal-left">
+        <div class="avatar-wrap">
+          <div class="avatar-ring"></div>
+          <div class="avatar-img">
+            <!-- Replace emoji with: <img src="images/profile.jpg" alt="Akash" /> -->
+            🧑‍💻
+          </div>
+          <div class="float-chip chip-1">
+            <div class="chip-label">Status</div>
+            <div class="chip-val">Open to Work 🚀</div>
+          </div>
+          <div class="float-chip chip-2">
+            <div class="chip-label">Location</div>
+            <div class="chip-val">Chennai, Tamilnadu</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about-content">
+        <div class="section-tag">About Me</div>
+        <h2 class="section-heading reveal">
+          Driven by curiosity,<br><span class="grad">fueled by design.</span>
+        </h2>
+
+        <p class="reveal d1">
+          Hey! I'm <strong>Akash</strong> — a final-year B.Tech Information Technology student
+          with a genuine passion for building things that live on the internet. I sit at the
+          crossroads of development and design, crafting interfaces that are not just functional,
+          but genuinely delightful to use.
+        </p>
+
+        <p class="reveal d2">
+          From architecting a full multi-vendor e-commerce platform to designing pixel-perfect
+          mobile UI flows in Figma, I bring a holistic perspective to every project. Currently
+          deepening my Java skills and exploring backend development — always hungry to grow.
+        </p>
+
+        <p class="reveal d3">
+          When I'm not coding, I'm sketching wireframes, experimenting with design systems,
+          or learning about the latest trends in web performance and accessibility.
+        </p>
+
+        <div class="about-tags reveal d4">
+          <span class="about-tag">🎨 UI/UX Design</span>
+          <span class="about-tag">⚡ Frontend Dev</span>
+          <span class="about-tag">☕ Java Learner</span>
+          <span class="about-tag">🖌️ Figma</span>
+          <span class="about-tag">📱 Mobile Design</span>
+          <span class="about-tag">🌐 Responsive Web</span>
+          <span class="about-tag">🚀 Problem Solver</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SKILLS SECTION
+══════════════════════════════════════════ -->
+<section id="skills">
+  <div class="container">
+    <div class="skills-header">
+      <div class="section-tag">What I Know</div>
+      <h2 class="section-heading reveal">Skills &amp; <span class="grad">Technologies</span></h2>
+      <p class="section-sub reveal d1" style="margin:0 auto;">
+        A snapshot of the tools and technologies I work with, and where I currently stand with each.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card glass-card reveal" data-progress="85">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-sub">Semantic · Accessible · SEO-ready</div>
+        <div class="skill-bar"><div class="skill-bar-fill"></div></div>
+        <div class="skill-pct">85%</div>
+      </div>
+
+      <div class="skill-card glass-card reveal d1" data-progress="80">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-sub">Flexbox · Grid · Animations</div>
+        <div class="skill-bar"><div class="skill-bar-fill"></div></div>
+        <div class="skill-pct">80%</div>
+      </div>
+
+      <div class="skill-card glass-card reveal d2" data-progress="65">
+        <div class="skill-icon">⚡</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-sub">DOM · ES6+ · Basic</div>
+        <div class="skill-bar"><div class="skill-bar-fill"></div></div>
+        <div class="skill-pct">65%</div>
+      </div>
+
+      <div class="skill-card glass-card reveal d3" data-progress="45">
+        <div class="skill-icon">☕</div>
+        <div class="skill-name">Java</div>
+        <div class="skill-sub">OOP · Currently Learning</div>
+        <div class="skill-bar"><div class="skill-bar-fill"></div></div>
+        <div class="skill-pct">45%</div>
+      </div>
+
+      <div class="skill-card glass-card reveal d1" data-progress="78">
+        <div class="skill-icon">🖌️</div>
+        <div class="skill-name">UI/UX Design</div>
+        <div class="skill-sub">Figma · Wireframes · Prototypes</div>
+        <div class="skill-bar"><div class="skill-bar-fill"></div></div>
+        <div class="skill-pct">78%</div>
+      </div>
+
+      <div class="skill-card glass-card reveal d2" data-progress="70">
+        <div class="skill-icon">🧠</div>
+        <div class="skill-name">Computer Science</div>
+        <div class="skill-sub">DSA · OS · DBMS Basics</div>
+        <div class="skill-bar"><div class="skill-bar-fill"></div></div>
+        <div class="skill-pct">70%</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROJECTS SECTION
+══════════════════════════════════════════ -->
+<section id="projects">
+  <div class="container">
+    <div class="projects-header">
+      <div class="section-tag">What I've Built</div>
+      <h2 class="section-heading reveal">Featured <span class="grad">Projects</span></h2>
+      <p class="section-sub reveal d1">
+        A selection of projects that showcase my skills across development and design.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <article class="project-card glass-card reveal">
+        <div class="project-thumb thumb-1">
+          <!-- Replace with: <img src="images/project-ecommerce.jpg" alt="E-Commerce Project" /> -->
+          🛒
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+            <a href="#" class="btn btn-ghost btn-sm">GitHub</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-chips">
+            <span class="chip chip-v">HTML</span>
+            <span class="chip chip-p">CSS</span>
+            <span class="chip chip-c">JavaScript</span>
+          </div>
+          <h3 class="project-title">Multi-Vendor E-Commerce Marketplace</h3>
+          <p class="project-desc">
+            A feature-rich online marketplace enabling multiple vendors to register, list,
+            and manage their products. Built with a focus on usability, accessibility, and
+            modern design patterns.
+          </p>
+          <ul class="project-features">
+            <li>Vendor registration &amp; management dashboard</li>
+            <li>Product listing with categories &amp; smart filters</li>
+            <li>Dark mode toggle throughout the app</li>
+            <li>OTP-based login authentication flow</li>
+            <li>Fully responsive across all screen sizes</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="proj-link">↗ Live Demo</a>
+            <a href="#" class="proj-link">⌥ Source Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card glass-card reveal d1">
+        <div class="project-thumb thumb-2">
+          🍔
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">View Prototype</a>
+            <a href="#" class="btn btn-ghost btn-sm">Figma</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-chips">
+            <span class="chip chip-p">Figma</span>
+            <span class="chip chip-v">UI/UX</span>
+            <span class="chip chip-c">Mobile Design</span>
+          </div>
+          <h3 class="project-title">Food Ordering App — UI Design</h3>
+          <p class="project-desc">
+            A clean, intuitive mobile app UI designed end-to-end in Figma. Prioritizes
+            seamless user journeys from food discovery to checkout, with a strong visual
+            hierarchy and consistent design language.
+          </p>
+          <ul class="project-features">
+            <li>Mobile-first design system with reusable components</li>
+            <li>Interactive prototype with smooth transitions</li>
+            <li>Restaurant listing, cart, and checkout flows</li>
+            <li>Accessibility-first color palette &amp; typography</li>
+            <li>Dark &amp; light mode variants</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="proj-link">↗ View Prototype</a>
+            <a href="#" class="proj-link">⌥ Figma File</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card glass-card reveal d2">
+        <div class="project-thumb thumb-3">
+          💫
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+            <a href="#" class="btn btn-ghost btn-sm">GitHub</a>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-chips">
+            <span class="chip chip-v">HTML</span>
+            <span class="chip chip-p">CSS</span>
+            <span class="chip chip-pk">JS Animations</span>
+          </div>
+          <h3 class="project-title">Romantic Interactive Website</h3>
+          <p class="project-desc">
+            A creative, emotion-driven storytelling website built entirely with vanilla HTML,
+            CSS, and JavaScript. Demonstrates that the browser is a canvas for art and
+            narrative experiences.
+          </p>
+          <ul class="project-features">
+            <li>Particle-based animated background system</li>
+            <li>Scroll-triggered cinematic narrative reveals</li>
+            <li>Custom micro-interactions on every element</li>
+            <li>Smooth page transitions &amp; easing curves</li>
+            <li>Zero dependencies — pure vanilla JS</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="proj-link">↗ Live Demo</a>
+            <a href="#" class="proj-link">⌥ Source Code</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     EDUCATION SECTION
+══════════════════════════════════════════ -->
+<section id="education">
+  <div class="container">
+    <div class="edu-header">
+      <div class="section-tag">My Journey</div>
+      <h2 class="section-heading reveal">Education <span class="grad">Timeline</span></h2>
+      <p class="section-sub reveal d1">My academic path that shaped my technical foundation and creative thinking.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="tl-item glass-card">
+        <div class="tl-dot">🎓</div>
+        <div class="tl-body">
+          <div class="tl-year">2022 – 2026 · Ongoing</div>
+          <div class="tl-inst">B.Tech — Information Technology</div>
+          <div class="tl-deg">
+            Tamil Nadu, India. Pursuing a four-year undergraduate program covering
+            data structures, algorithms, software engineering, database systems, and UI/UX design.
+            Active member of the college tech community.
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item glass-card">
+        <div class="tl-dot">📚</div>
+        <div class="tl-body">
+          <div class="tl-year">2020 – 2022</div>
+          <div class="tl-inst">Higher Secondary (12th Grade)</div>
+          <div class="tl-deg">
+            Tamil Nadu State Board. Studied Computer Science as a core subject. Developed strong
+            logical thinking and programming fundamentals. Scored above 80%.
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item glass-card">
+        <div class="tl-dot">🏫</div>
+        <div class="tl-body">
+          <div class="tl-year">Before 2020</div>
+          <div class="tl-inst">Secondary School (10th Grade)</div>
+          <div class="tl-deg">
+            Tamil Nadu State Board. Built a solid academic foundation with excellent scores.
+            Discovered an early interest in computers and creative problem-solving.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CERTIFICATIONS SECTION
+══════════════════════════════════════════ -->
+<section id="certifications">
+  <div class="container">
+    <div class="cert-header">
+      <div class="section-tag">Credentials</div>
+      <h2 class="section-heading reveal">Certifications &amp; <span class="grad">Achievements</span></h2>
+      <p class="section-sub reveal d1">Proof of continuous learning beyond the classroom.</p>
+    </div>
+
+    <div class="cert-grid">
+
+      <div class="cert-card glass-card reveal">
+        <div class="cert-icon">🎯</div>
+        <div>
+          <div class="cert-issuer">Google / Coursera</div>
+          <div class="cert-name">UX Design Fundamentals</div>
+          <div class="cert-date">2024 — Replace with your real cert</div>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card reveal d1">
+        <div class="cert-icon">🌐</div>
+        <div>
+          <div class="cert-issuer">freeCodeCamp</div>
+          <div class="cert-name">Responsive Web Design</div>
+          <div class="cert-date">2024 — Replace with your real cert</div>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card reveal d2">
+        <div class="cert-icon">☕</div>
+        <div>
+          <div class="cert-issuer">NPTEL / Swayam</div>
+          <div class="cert-name">Programming in Java</div>
+          <div class="cert-date">2024 — Replace with your real cert</div>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card reveal d3">
+        <div class="cert-icon">🖌️</div>
+        <div>
+          <div class="cert-issuer">Figma / Coursera</div>
+          <div class="cert-name">UI Design Essentials</div>
+          <div class="cert-date">2024 — Replace with your real cert</div>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card reveal">
+        <div class="cert-icon">🧠</div>
+        <div>
+          <div class="cert-issuer">Your Issuer Here</div>
+          <div class="cert-name">Add Your Certification</div>
+          <div class="cert-date">Year — Platform</div>
+        </div>
+      </div>
+
+      <div class="cert-card glass-card reveal d1">
+        <div class="cert-icon">🏆</div>
+        <div>
+          <div class="cert-issuer">Your Issuer Here</div>
+          <div class="cert-name">Add Your Achievement</div>
+          <div class="cert-date">Year — Platform</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTACT SECTION
+══════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-heading reveal">Let's Build Something <span class="grad">Together</span></h2>
+
+    <div class="contact-wrap">
+      <div class="contact-card glass-card reveal">
+
+        <p>
+          I'm actively seeking internship and fresher opportunities in software development
+          and UI/UX design. Whether you have a project, a job offer, or just want to say hi
+          — my inbox is always open. I usually reply within 24 hours.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="hello@company.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Internship Opportunity / Project Collaboration" />
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell me about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="sendBtn" style="justify-content:center;">
+            Send Message →
+          </button>
+        </form>
+
+        <div class="contact-socials">
+          <a href="mailto:akash@email.com" class="social-btn">📧 Email</a>
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" class="social-btn">💼 LinkedIn</a>
+          <a href="https://github.com/yourusername" target="_blank" class="social-btn">🐙 GitHub</a>
+          <a href="https://twitter.com/yourhandle" target="_blank" class="social-btn">🐦 Twitter</a>
+          <a href="assets/resume.pdf" class="social-btn" download>📄 Resume</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">AK.</div>
+      <div class="footer-copy">
+        Designed &amp; Built by <strong>Akash</strong> · Tamil Nadu, India · © 2025
+      </div>
+      <nav class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
